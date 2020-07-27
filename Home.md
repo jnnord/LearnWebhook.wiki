@@ -1,4 +1,5 @@
 ***What is Azure Functions?***
+kalle!
 
 Azure Functions is a serverless compute service. It enables you to run code without having to explicitly provision or manage any infrastructure. 
 You can use Azure Functions to run script or code in response to a variety of events.
